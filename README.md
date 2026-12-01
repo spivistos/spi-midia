@@ -9,6 +9,7 @@ O Buffer só aceita imagens e vídeos por link público e direto. Este repositó
 - **Repositório público.** Só entra conteúdo de feed e stories que vai ser publicado no Instagram.
 - **Nunca entra aqui:** preço de agência, lâminas para agências, tabelas de preço, dados de clientes ou qualquer material interno.
 - A arte entra perto da data de agendamento, não semanas antes.
+- **Não apagar antes de publicar.** O Buffer guarda o link, não uma cópia da imagem: o arquivo precisa continuar aqui até o post sair.
 
 ## Organização
 
